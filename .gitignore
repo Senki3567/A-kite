@@ -1,0 +1,20 @@
+# Ignore all
+*
+
+# Unignoring important project files
+!.gitattributes
+!.gitignore
+!*.ass
+!*.txt
+!*.srt
+!*.xml
+!*.md
+!*.sub
+!*.sup
+!*/
+*keyframes.txt
+
+# Fonts
+!*.otf
+!*.ttf
+!*.ttc
