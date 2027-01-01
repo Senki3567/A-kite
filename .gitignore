@@ -27,3 +27,6 @@
 !poster_logo.png
 !poster_logo.pcraft
 !_logo_assets/*.png
+
+# Sign renders
+!sign_renders/*.mp4
