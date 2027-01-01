@@ -18,3 +18,12 @@
 !*.otf
 !*.ttf
 !*.ttc
+
+# Poster, banner & logo assets
+!banner.png
+!banner_logo.png
+!banner_logo.pcraft
+!poster.png
+!poster_logo.png
+!poster_logo.pcraft
+!_logo_assets/*.png
